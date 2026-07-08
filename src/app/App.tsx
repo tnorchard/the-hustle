@@ -26,7 +26,7 @@ const LINKS = {
 };
 
 const MISSION =
-  "The mission at The Hustle is to create a space to teach skills and provide opportunities for students who are interested in entrepreneurship and business.";
+  "The Hustle uses entrepreneurship to teach young people in underserved communities the professional skills—communication, problem-solving, financial literacy, and self-advocacy—along with the confidence and connections to build their futures in any career or path they choose.";
 
 /* ─── Utility ─────────────────────────────────────────────── */
 const f = {
@@ -116,9 +116,9 @@ function Navbar() {
 
   const links = [
     { label: "Home", id: "home" },
-    { label: "Gallery", id: "gallery" },
     { label: "Our Program", id: "program" },
     { label: "Our History", id: "history" },
+    { label: "Gallery", id: "gallery" },
     { label: "Contact Us", id: "contact" },
   ];
 
