@@ -16,7 +16,7 @@ import gallerySweatsuitSketch from "../assets/gallery-sweatsuit-sketch.png";
 
 /* ─── Links ───────────────────────────────────────────────── */
 const LINKS = {
-  donate: "https://givebutter.com/thehustle26-27",
+  donate: "https://givebutter.com/thehustleraise",
   instagram: "https://www.instagram.com/thehustlepresents/",
   linkedin:
     "https://www.linkedin.com/company/thehustlepresents/posts/?feedView=all",
